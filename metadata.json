@@ -1,0 +1,6 @@
+{
+  "name": "Example Atelier",
+  "description": "Small-batch luxury scented candles and fine home fragrance hand-poured in clean-burning soy wax and botanical blends. Little Details, Beautiful Moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
